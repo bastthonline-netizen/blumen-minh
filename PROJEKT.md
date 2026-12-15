@@ -28,3 +28,9 @@ Hero, Bewertung, Mosaik, Ablauf, Für jeden Anlass, Vorbestellen, Saison (dunkel
 
 ## Annahmen
 Wie Version 4 und 5: Fotos KI-Platzhalter, Angebot und Saisonblumen angenommen, Impressum/Datenschutz Entwürfe.
+
+## Online (seit 15.12.2026)
+- Repo (öffentlich): https://github.com/bastthonline-netizen/blumen-minh
+- Ansehen: https://bastthonline-netizen.github.io/blumen-minh/ (GitHub Pages, Zweig main)
+- noindex gesetzt, damit Google die Probeseite nicht als offizielle Seite des Ladens listet
+- Änderungen: committen und pushen, Pages baut automatisch neu
