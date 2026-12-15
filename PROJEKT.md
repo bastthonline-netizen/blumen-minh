@@ -34,3 +34,11 @@ Wie Version 4 und 5: Fotos KI-Platzhalter, Angebot und Saisonblumen angenommen, 
 - Ansehen: https://bastthonline-netizen.github.io/blumen-minh/ (GitHub Pages, Zweig main)
 - noindex gesetzt, damit Google die Probeseite nicht als offizielle Seite des Ladens listet
 - Änderungen: committen und pushen, Pages baut automatisch neu
+
+## Version 4 im selben Repo (seit 15.12.2026)
+- Ordner `v4/` ist eine Kopie von `../blumen-minh-v4/` (ohne PROJEKT.md, PRODUCT.md), online unter https://bastthonline-netizen.github.io/blumen-minh/v4/
+- Nichts aus v5 drin (kein Konfigurator, keine Anlass-Leiste). Eigene Farben und automatischer Dunkelmodus bleiben wie in v4.
+- Neu in v4: Hero-Text „Rufen Sie an, sagen Sie uns Ihren Wunsch, und holen Sie Ihre Blumen frisch gebunden bei uns im Laden ab.“ und direkt nach der Bewertung das dunkelgrüne Band `.call#anrufen` (große Telefonnummer als Anruf-Link, Live-Status, Abholadresse, Route planen). Einblendung per GSAP in `v4/app.js`.
+- Alle drei v4-Seiten auf noindex, nofollow.
+- Umschalter: `versionen.js` im Hauptordner baut oben mittig eine Pille „Version 4 | Version 6“ ein (eingebunden mit `data-current="4"` bzw. `"6"`), blendet sich aus, sobald der Hero aus dem Bild ist.
+- Änderungen an v4 nur noch hier in `v4/` machen, der alte Ordner `blumen-minh-v4/` ist der Stand davor.
